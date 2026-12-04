@@ -6,3 +6,4 @@ __pycache__/
 *.py[cod]
 /runs/
 /rsi-small-model-repro.tar.gz
+.zcode
