@@ -1,0 +1,18 @@
+Agent RSI 小模型复现包（2026-11-22 打包）
+========================================
+
+内容：
+- skillopt/  SkillOpt（microsoft/SkillOpt，MIT，NeurIPS 2026 Spotlight）
+             克隆于 2026-11-21，HEAD 4fa83964c71a62dc7b815b344f6272d3383b6eb1
+             上游：https://github.com/microsoft/SkillOpt
+- gepa/      GEPA（gepa-ai/gepa，MIT，ICLR 2026 Oral）
+             克隆于 2026-11-21，HEAD ce5b0d6e3d6af6c6dbec6de2c54536bbb961d309
+             上游：https://github.com/gepa-ai/gepa
+- small-model/  复现配置（README.md、SkillOpt 启动脚本、GEPA AIME 驱动、冒烟脚本）
+- runs/      GEPA AIME 小预算冒烟的运行记录（3 轮，最优验证分 0.1）
+
+不含：.git（上游地址见上，可自行重新克隆）、虚拟环境（.venv-skillopt、
+.venv-gepa，需自行重建，见 small-model/README.md）、真实 API key。
+
+使用：先读 small-model/README.md。真实密钥统一放 small-model/.env（唯一
+位置）；运行/调试脚本禁止读取 .env，运行前手动 export FEATHERLESS_API_KEY。

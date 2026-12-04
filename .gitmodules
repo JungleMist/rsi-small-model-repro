@@ -1,0 +1,8 @@
+[submodule "skillopt"]
+	path = skillopt
+	url = https://github.com/microsoft/SkillOpt.git
+	branch = main
+[submodule "gepa"]
+	path = gepa
+	url = https://github.com/gepa-ai/gepa.git
+	branch = main
