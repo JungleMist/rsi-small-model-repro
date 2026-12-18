@@ -1,0 +1,376 @@
+[
+  {
+    "label": "4B+DS noskill mt12",
+    "run_dir": "/home/sujunhang/rsi-small-model-repro/skillopt/outputs/skillopt_spreadsheetbench_qwen3.5-4b_deepseek_noskill_w8_t2400_mt12_tp4_20261213_112532",
+    "config": {
+      "optimizer_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "target_model": "qwen3.5-4b",
+      "skill_init": "/home/sujunhang/rsi-small-model-repro/small-model/skillopt/no_skill.md",
+      "train_size": 80,
+      "num_epochs": 4,
+      "total_steps": 8,
+      "batch_size": 40,
+      "minibatch_size": 8,
+      "workers": 8,
+      "exec_timeout": 2400,
+      "seed": 42,
+      "split_dir": "/home/sujunhang/rsi-small-model-repro/skillopt/data/spreadsheetbench_split",
+      "target_base_url": "http://127.0.0.1:8000/v1",
+      "optimizer_base_url": "https://api.featherless.ai/v1"
+    },
+    "selection": {
+      "baseline_hard": 0.25,
+      "best_hard": 0.325,
+      "final_hard": 0.25,
+      "best_step": 3,
+      "best_origin": "step_0003",
+      "accepts": 2,
+      "rejects": 6,
+      "skips": 0
+    },
+    "test": {
+      "baseline_hard": 0.21071428571428572,
+      "final_hard": 0.25,
+      "last_skill_hard": 0.26071428571428573,
+      "delta_pp": 3.9285714285714284,
+      "n": 280,
+      "baseline_pass": 59,
+      "final_pass": 70,
+      "fail_to_pass": 32,
+      "pass_to_fail": 21,
+      "stable_pass": 38,
+      "retention": 0.6440677966101694,
+      "mcnemar_p": 0.16897782228771874,
+      "categories": {
+        "cell_level": {
+          "baseline": 30,
+          "final": 37,
+          "total": 193
+        },
+        "sheet_level": {
+          "baseline": 29,
+          "final": 33,
+          "total": 87
+        },
+        "overall": {
+          "baseline": 59,
+          "final": 70,
+          "total": 280
+        }
+      }
+    },
+    "failures": {
+      "baseline": {
+        "pass": 59,
+        "eval-mismatch": 192,
+        "exec-error": 26,
+        "unexpected": 3
+      },
+      "final": {
+        "eval-mismatch": 206,
+        "pass": 70,
+        "unexpected": 3,
+        "exec-error": 1
+      },
+      "last_skill": {
+        "eval-mismatch": 202,
+        "pass": 73,
+        "unexpected": 3,
+        "exec-error": 2
+      }
+    },
+    "tokens": {
+      "optimizer_calls": 86,
+      "optimizer_prompt_tokens": 5915579,
+      "optimizer_completion_tokens": 113302,
+      "optimizer_cost_usd": 1.433,
+      "all": {
+        "calls": 6405,
+        "prompt_tokens": 50827776,
+        "completion_tokens": 14073094,
+        "total_tokens": 64900870
+      }
+    },
+    "skill": {
+      "best_size_b": 8617,
+      "final_size_b": 27348,
+      "history_candidate_lens": [
+        5180,
+        3666,
+        8601,
+        12953,
+        19163,
+        18810,
+        21149,
+        21149
+      ],
+      "train_id_mentions": 0,
+      "train_ids_mentioned": []
+    },
+    "wall_time_s": 22391.1,
+    "actions": {
+      "reject": 6,
+      "accept_new_best": 2
+    },
+    "steps": [
+      {
+        "step": 1,
+        "epoch": 1,
+        "rollout_hard": 0.275,
+        "selection_hard": 0.175,
+        "action": "reject",
+        "candidate_skill_len": 5180,
+        "wall_time_s": 1748.1
+      },
+      {
+        "step": 2,
+        "epoch": 1,
+        "rollout_hard": 0.3,
+        "selection_hard": 0.275,
+        "action": "accept_new_best",
+        "candidate_skill_len": 3666,
+        "wall_time_s": 1545.5
+      },
+      {
+        "step": 3,
+        "epoch": 2,
+        "rollout_hard": 0.375,
+        "selection_hard": 0.325,
+        "action": "accept_new_best",
+        "candidate_skill_len": 8601,
+        "wall_time_s": 1540.9
+      },
+      {
+        "step": 4,
+        "epoch": 2,
+        "rollout_hard": 0.425,
+        "selection_hard": 0.3,
+        "action": "reject",
+        "candidate_skill_len": 12953,
+        "wall_time_s": 1742.1
+      },
+      {
+        "step": 5,
+        "epoch": 3,
+        "rollout_hard": 0.475,
+        "selection_hard": 0.25,
+        "action": "reject",
+        "candidate_skill_len": 19163,
+        "wall_time_s": 1440.7
+      },
+      {
+        "step": 6,
+        "epoch": 3,
+        "rollout_hard": 0.475,
+        "selection_hard": 0.25,
+        "action": "reject",
+        "candidate_skill_len": 18810,
+        "wall_time_s": 1595.1
+      },
+      {
+        "step": 7,
+        "epoch": 4,
+        "rollout_hard": 0.425,
+        "selection_hard": 0.3,
+        "action": "reject",
+        "candidate_skill_len": 21149,
+        "wall_time_s": 1542.1
+      },
+      {
+        "step": 8,
+        "epoch": 4,
+        "rollout_hard": 0.575,
+        "selection_hard": 0.3,
+        "action": "reject",
+        "candidate_skill_len": 21149,
+        "wall_time_s": 1075.4
+      }
+    ]
+  },
+  {
+    "label": "9B+DS noskill mt12",
+    "run_dir": "/home/sujunhang/rsi-small-model-repro/skillopt/outputs/skillopt_spreadsheetbench_qwen3.5-9b_deepseek_noskill_w8_t2400_mt12_tp4_20261213_112534",
+    "config": {
+      "optimizer_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "target_model": "qwen3.5-9b",
+      "skill_init": "/home/sujunhang/rsi-small-model-repro/small-model/skillopt/no_skill.md",
+      "train_size": 80,
+      "num_epochs": 4,
+      "total_steps": 8,
+      "batch_size": 40,
+      "minibatch_size": 8,
+      "workers": 8,
+      "exec_timeout": 2400,
+      "seed": 42,
+      "split_dir": "/home/sujunhang/rsi-small-model-repro/skillopt/data/spreadsheetbench_split",
+      "target_base_url": "http://127.0.0.1:8001/v1",
+      "optimizer_base_url": "https://api.featherless.ai/v1"
+    },
+    "selection": {
+      "baseline_hard": 0.4,
+      "best_hard": 0.475,
+      "final_hard": 0.375,
+      "best_step": 3,
+      "best_origin": "step_0003",
+      "accepts": 2,
+      "rejects": 6,
+      "skips": 0
+    },
+    "test": {
+      "baseline_hard": 0.3464285714285714,
+      "final_hard": 0.3392857142857143,
+      "last_skill_hard": 0.35,
+      "delta_pp": -0.7142857142857117,
+      "n": 280,
+      "baseline_pass": 97,
+      "final_pass": 95,
+      "fail_to_pass": 30,
+      "pass_to_fail": 32,
+      "stable_pass": 65,
+      "retention": 0.6701030927835051,
+      "mcnemar_p": 0.899076313652859,
+      "categories": {
+        "cell_level": {
+          "baseline": 59,
+          "final": 60,
+          "total": 193
+        },
+        "sheet_level": {
+          "baseline": 38,
+          "final": 35,
+          "total": 87
+        },
+        "overall": {
+          "baseline": 97,
+          "final": 95,
+          "total": 280
+        }
+      }
+    },
+    "failures": {
+      "baseline": {
+        "eval-mismatch": 180,
+        "pass": 97,
+        "unexpected": 3
+      },
+      "final": {
+        "pass": 95,
+        "eval-mismatch": 182,
+        "unexpected": 3
+      },
+      "last_skill": {
+        "eval-mismatch": 178,
+        "pass": 98,
+        "unexpected": 3,
+        "exec-error": 1
+      }
+    },
+    "tokens": {
+      "optimizer_calls": 84,
+      "optimizer_prompt_tokens": 6204337,
+      "optimizer_completion_tokens": 116723,
+      "optimizer_cost_usd": 1.501,
+      "all": {
+        "calls": 4806,
+        "prompt_tokens": 47743797,
+        "completion_tokens": 10109573,
+        "total_tokens": 57853370
+      }
+    },
+    "skill": {
+      "best_size_b": 13230,
+      "final_size_b": 31842,
+      "history_candidate_lens": [
+        3382,
+        5818,
+        13202,
+        18903,
+        23173,
+        24082,
+        37208,
+        36722
+      ],
+      "train_id_mentions": 0,
+      "train_ids_mentioned": []
+    },
+    "wall_time_s": 24839.0,
+    "actions": {
+      "reject": 6,
+      "accept_new_best": 2
+    },
+    "steps": [
+      {
+        "step": 1,
+        "epoch": 1,
+        "rollout_hard": 0.525,
+        "selection_hard": 0.4,
+        "action": "reject",
+        "candidate_skill_len": 3382,
+        "wall_time_s": 2155.4
+      },
+      {
+        "step": 2,
+        "epoch": 1,
+        "rollout_hard": 0.525,
+        "selection_hard": 0.45,
+        "action": "accept_new_best",
+        "candidate_skill_len": 5818,
+        "wall_time_s": 1773.7
+      },
+      {
+        "step": 3,
+        "epoch": 2,
+        "rollout_hard": 0.6,
+        "selection_hard": 0.475,
+        "action": "accept_new_best",
+        "candidate_skill_len": 13202,
+        "wall_time_s": 1689.7
+      },
+      {
+        "step": 4,
+        "epoch": 2,
+        "rollout_hard": 0.5,
+        "selection_hard": 0.45,
+        "action": "reject",
+        "candidate_skill_len": 18903,
+        "wall_time_s": 2099.3
+      },
+      {
+        "step": 5,
+        "epoch": 3,
+        "rollout_hard": 0.55,
+        "selection_hard": 0.325,
+        "action": "reject",
+        "candidate_skill_len": 23173,
+        "wall_time_s": 1912.2
+      },
+      {
+        "step": 6,
+        "epoch": 3,
+        "rollout_hard": 0.675,
+        "selection_hard": 0.3,
+        "action": "reject",
+        "candidate_skill_len": 24082,
+        "wall_time_s": 1815.6
+      },
+      {
+        "step": 7,
+        "epoch": 4,
+        "rollout_hard": 0.55,
+        "selection_hard": 0.35,
+        "action": "reject",
+        "candidate_skill_len": 37208,
+        "wall_time_s": 1910.9
+      },
+      {
+        "step": 8,
+        "epoch": 4,
+        "rollout_hard": 0.675,
+        "selection_hard": 0.35,
+        "action": "reject",
+        "candidate_skill_len": 36722,
+        "wall_time_s": 1551.0
+      }
+    ]
+  }
+]
